@@ -5,7 +5,7 @@ Je reconstruis mon portfolio de développeur débutant en apprenant par la prati
 ## Projets de formation en cours
 
 - [**Study Planner CLI**](https://github.com/lynamaya04-hue/study-planner-cli) : planificateur de séances de révision en Python, utilisable depuis le terminal.
-- [**Contrast Checker Web**](https://github.com/lynamaya04-hue/contrast-checker-web) : outil web de vérification du contraste des couleurs accessibles, sans dépendance d’exécution.
+- [**Contrast Checker Web**](https://github.com/lynamaya04-hue/contrast-checker-web) : outil web de vérification du contraste des couleurs accessibles, sans dépendance d’exécution. [Démo en ligne](https://lynamaya04-hue.github.io/contrast-checker-web/).
 
 Ces deux projets sont de nouveaux projets d’apprentissage démarrés en décembre 2026 avec l’aide de l’IA ; ils ne représentent pas des contributions historiques, des utilisateurs existants ni une adoption vérifiée.
 
